@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Palette principale Dark Premium (inchangée) ===== -->
+    <color name="background">#101114</color>
+    <color name="surface">#1C1D22</color>
+    <color name="gold">#C5A45B</color>
+    <color name="text_primary">#F5F5F5</color>
+    <color name="text_secondary">#777982</color>
+    <color name="success">#278B69</color>
+    <color name="danger">#D9534F</color>
+
+    <!-- ===== Nuances complémentaires ===== -->
+    <!-- Surface plus claire : cartes en relief, champs de saisie -->
+    <color name="surface_variant">#26272D</color>
+    <!-- Bordures fines des cartes et séparateurs -->
+    <color name="divider">#2C2D33</color>
+    <!-- Or foncé : état pressé des boutons -->
+    <color name="gold_dark">#A88A45</color>
+    <!-- Or transparent (20 %) : fonds d'icônes, élément actif de la navigation -->
+    <color name="gold_transparent">#33C5A45B</color>
+    <!-- Texte sur fond doré -->
+    <color name="on_gold">#101114</color>
+
+    <!-- ===== Couleurs de base (souvent référencées par le modèle) ===== -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>

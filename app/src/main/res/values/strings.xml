@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">SpendWise</string>
+    <string name="greeting">Bonjour</string>
+    <string name="profile_content_description">Profil</string>
+    <string name="balance_label">Solde disponible</string>
+    <string name="income_label">Revenus</string>
+    <string name="expense_label">Dépenses</string>
+    <string name="expense_breakdown">Répartition des dépenses</string>
+    <string name="expense_chart_description">Graphique en anneau des dépenses par catégorie</string>
+    <string name="chart_center_title">Dépenses</string>
+    <string name="recent_transactions">Dernières transactions</string>
+    <string name="view_all">Voir tout</string>
+    <string name="currency_mad">MAD</string>
+    <string name="income_sign">+</string>
+    <string name="expense_sign">−</string>
+    <string name="transaction_metadata">%1$s · %2$s</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_savings">Épargne</string>
+    <string name="nav_profile">Profil</string>
+    <string name="coming_soon">Bientôt disponible</string>
+    <string name="category_restaurant">Restaurant</string>
+    <string name="category_freelance">Freelance</string>
+    <string name="category_bills">Factures</string>
+    <string name="category_food">Café</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_groceries">Courses</string>
+    <string name="category_housing">Logement</string>
+    <string name="category_income">Revenu</string>
+    <string name="transaction_restaurant">Restaurant</string>
+    <string name="transaction_freelance">Mission freelance</string>
+    <string name="transaction_electricity">Facture d’électricité</string>
+    <string name="transaction_cafe">Café des Habous</string>
+    <string name="transaction_transport">Tramway Casa</string>
+    <string name="transaction_groceries">Courses Marjane</string>
+    <string name="transaction_rent">Loyer</string>
+    <string name="transaction_salary">Salaire</string>
+    <string name="month_year_pattern" translatable="false">MMMM yyyy</string>
+    <string name="transaction_date_pattern" translatable="false">dd MMM</string>
+</resources>

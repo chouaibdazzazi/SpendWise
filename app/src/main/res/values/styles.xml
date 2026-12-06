@@ -1,0 +1,81 @@
+<resources>
+    <style name="SpendWise.Text" parent="@android:style/Widget.TextView" />
+
+    <style name="SpendWise.Text.Greeting">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_greeting</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.Brand">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/text_brand</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.Label">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.Balance">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_balance</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.Month">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_month</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.IncomeAmount">
+        <item name="android:textColor">@color/success</item>
+        <item name="android:textSize">@dimen/text_summary_amount</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.ExpenseAmount">
+        <item name="android:textColor">@color/danger</item>
+        <item name="android:textSize">@dimen/text_summary_amount</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.SectionTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_section_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.Link">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/text_link</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.TransactionTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_transaction_title</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.TransactionMetadata">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_transaction_metadata</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.TransactionAmount">
+        <item name="android:textSize">@dimen/text_transaction_amount</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+</resources>
