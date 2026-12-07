@@ -202,6 +202,18 @@
         </LinearLayout>
 
         <TextView
+            android:id="@+id/empty_state_message"
+            style="@style/SpendWise.Text.Label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16"
+            android:background="@drawable/bg_card_surface"
+            android:gravity="center"
+            android:padding="@dimen/space_16"
+            android:text="@string/dashboard_empty_message"
+            android:visibility="gone" />
+
+        <TextView
             style="@style/SpendWise.Text.SectionTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

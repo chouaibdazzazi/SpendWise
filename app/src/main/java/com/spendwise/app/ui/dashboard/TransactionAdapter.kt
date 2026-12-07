@@ -10,6 +10,9 @@ import com.spendwise.app.databinding.ItemTransactionBinding
 import com.spendwise.app.models.Transaction
 import com.spendwise.app.models.TransactionType
 import com.spendwise.app.utils.CurrencyFormatter
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import kotlin.math.abs
 
 class TransactionAdapter(
@@ -51,20 +54,39 @@ class TransactionAdapter(
             val amountColor = if (isIncome) R.color.success else R.color.danger
             val sign = if (isIncome) incomeSign else expenseSign
 
-            binding.transactionIcon.setImageResource(transaction.iconRes)
+            binding.transactionIcon.setImageResource(categoryIcon(transaction.category))
             ImageViewCompat.setImageTintList(
                 binding.transactionIcon,
                 ContextCompat.getColorStateList(context, R.color.gold)
             )
-            binding.transactionTitle.text = transaction.title
+            binding.transactionTitle.text = transaction.description
             binding.transactionMetadata.text = context.getString(
                 R.string.transaction_metadata,
                 transaction.category,
-                transaction.date
+                SimpleDateFormat(
+                    context.getString(R.string.transaction_date_pattern),
+                    Locale.FRANCE
+                ).format(Date(transaction.date))
             )
             binding.transactionAmount.text =
                 sign + CurrencyFormatter.format(abs(transaction.amount), currencyLabel)
             binding.transactionAmount.setTextColor(ContextCompat.getColor(context, amountColor))
+        }
+
+        private fun categoryIcon(category: String): Int {
+            val context = binding.root.context
+            return when (category) {
+                context.getString(R.string.category_restaurant) -> R.drawable.ic_restaurant
+                context.getString(R.string.category_groceries) -> R.drawable.ic_cart
+                context.getString(R.string.category_transport) -> R.drawable.ic_transport
+                context.getString(R.string.category_food) -> R.drawable.ic_coffee
+                context.getString(R.string.category_housing) -> R.drawable.ic_home
+                context.getString(R.string.category_bills) -> R.drawable.ic_electricity
+                context.getString(R.string.category_salary) -> R.drawable.ic_salary
+                context.getString(R.string.category_freelance) -> R.drawable.ic_work
+                context.getString(R.string.category_health) -> R.drawable.ic_savings
+                else -> R.drawable.ic_transactions
+            }
         }
     }
 }

@@ -1,15 +1,8 @@
 package com.spendwise.app.models
 
-import androidx.annotation.DrawableRes
+import com.spendwise.app.data.local.entity.TransactionEntity
 
-data class Transaction(
-    val title: String,
-    val category: String,
-    val date: String,
-    val amount: Double,
-    val type: TransactionType,
-    @param:DrawableRes val iconRes: Int
-)
+typealias Transaction = TransactionEntity
 
 enum class TransactionType {
     INCOME,

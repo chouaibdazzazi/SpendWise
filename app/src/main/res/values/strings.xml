@@ -8,6 +8,8 @@
     <string name="expense_breakdown">Répartition des dépenses</string>
     <string name="expense_chart_description">Graphique en anneau des dépenses par catégorie</string>
     <string name="chart_center_title">Dépenses</string>
+    <string name="empty_chart_message">Aucune dépense\nce mois-ci</string>
+    <string name="dashboard_empty_message">Aucune transaction pour le moment. Ajoutez vos revenus et dépenses pour commencer le suivi de votre budget.</string>
     <string name="recent_transactions">Dernières transactions</string>
     <string name="view_all">Voir tout</string>
     <string name="currency_mad">MAD</string>
@@ -33,6 +35,10 @@
     <string name="category_groceries">Courses</string>
     <string name="category_housing">Logement</string>
     <string name="category_income">Revenu</string>
+    <string name="category_salary">Salaire</string>
+    <string name="category_health">Santé</string>
+    <string name="category_leisure">Loisirs</string>
+    <string name="category_other">Autre</string>
     <string name="transaction_restaurant">Restaurant</string>
     <string name="transaction_freelance">Mission freelance</string>
     <string name="transaction_electricity">Facture d’électricité</string>
