@@ -43,10 +43,13 @@
             </LinearLayout>
 
             <FrameLayout
+                android:id="@+id/profile_button"
                 android:layout_width="@dimen/profile_button_size"
                 android:layout_height="@dimen/profile_button_size"
                 android:background="@drawable/bg_profile_circle"
-                android:contentDescription="@string/profile_content_description">
+                android:clickable="true"
+                android:contentDescription="@string/profile_content_description"
+                android:focusable="true">
 
                 <ImageView
                     android:layout_width="@dimen/icon_large"
@@ -238,9 +241,12 @@
                 android:text="@string/recent_transactions" />
 
             <TextView
+                android:id="@+id/view_all"
                 style="@style/SpendWise.Text.Link"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="true"
                 android:paddingStart="@dimen/space_8"
                 android:paddingTop="@dimen/space_8"
                 android:paddingBottom="@dimen/space_8"

@@ -2,8 +2,9 @@ package com.spendwise.app.ui.dashboard
 
 import android.graphics.Typeface
 import android.os.Bundle
-import android.text.SpannableStringBuilder
+import android.text.SpannableString
 import android.text.Spanned
+import android.text.style.AbsoluteSizeSpan
 import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
 import android.view.LayoutInflater
@@ -21,6 +22,7 @@ import com.spendwise.app.R
 import com.spendwise.app.databinding.FragmentDashboardBinding
 import com.spendwise.app.models.Transaction
 import com.spendwise.app.models.TransactionType
+import com.spendwise.app.ui.common.NavigationHost
 import com.spendwise.app.utils.CurrencyFormatter
 import java.text.SimpleDateFormat
 import java.util.Calendar
@@ -56,6 +58,12 @@ class DashboardFragment : Fragment() {
         binding.balanceAmount.text = CurrencyFormatter.format(income - expenses, currencyLabel)
         binding.incomeAmount.text = CurrencyFormatter.format(income, currencyLabel)
         binding.expenseAmount.text = CurrencyFormatter.format(expenses, currencyLabel)
+        binding.profileButton.setOnClickListener {
+            (activity as? NavigationHost)?.navigateTo(R.id.nav_profile)
+        }
+        binding.viewAll.setOnClickListener {
+            (activity as? NavigationHost)?.navigateTo(R.id.nav_transactions)
+        }
 
         setupExpenseChart(transactions, expenses, currencyLabel)
         setupTransactions(transactions, currencyLabel)
@@ -98,12 +106,12 @@ class DashboardFragment : Fragment() {
         val chart = binding.expenseChart
         val dataSet = PieDataSet(expenseEntries, null).apply {
             colors = listOf(
-                R.color.gold,
-                R.color.success,
-                R.color.danger,
-                R.color.gold_dark,
-                R.color.text_secondary,
-                R.color.white
+                R.color.chart_1,
+                R.color.chart_2,
+                R.color.chart_3,
+                R.color.chart_4,
+                R.color.chart_5,
+                R.color.chart_6
             ).map { ContextCompat.getColor(context, it) }
             sliceSpace = 3f
             selectionShift = 5f
@@ -114,8 +122,8 @@ class DashboardFragment : Fragment() {
             setUsePercentValues(false)
             setDrawEntryLabels(false)
             isDrawHoleEnabled = true
-            holeRadius = 66f
-            transparentCircleRadius = 70f
+            holeRadius = 68f
+            transparentCircleRadius = 72f
             setHoleColor(ContextCompat.getColor(context, R.color.surface))
             setCenterText(createChartCenterText(totalExpenses, currencyLabel))
             setCenterTextSize(
@@ -133,6 +141,9 @@ class DashboardFragment : Fragment() {
                 textSize = resources.getDimension(R.dimen.chart_legend_text_size) / density
                 form = Legend.LegendForm.CIRCLE
                 formSize = 8f
+                xEntrySpace = resources.getDimension(
+                    R.dimen.chart_legend_horizontal_spacing
+                ) / density
             }
             data = PieData(dataSet).apply {
                 setDrawValues(false)
@@ -142,26 +153,46 @@ class DashboardFragment : Fragment() {
         }
     }
 
-    private fun createChartCenterText(totalExpenses: Double, currencyLabel: String) =
-        SpannableStringBuilder().apply {
-            val title = getString(R.string.chart_center_title)
-            append(title)
-            append('\n')
-            val amountStart = length
-            append(CurrencyFormatter.format(totalExpenses, currencyLabel))
-            setSpan(
-                ForegroundColorSpan(ContextCompat.getColor(requireContext(), R.color.gold)),
-                amountStart,
-                length,
-                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
-            )
-            setSpan(
-                StyleSpan(Typeface.BOLD),
-                amountStart,
-                length,
-                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
-            )
-        }
+    private fun createChartCenterText(totalExpenses: Double, currencyLabel: String): SpannableString {
+        val title = getString(R.string.chart_center_title)
+        val amount = CurrencyFormatter.format(totalExpenses, currencyLabel)
+        val centerText = SpannableString("$title\n$amount")
+        val context = requireContext()
+        val titleEnd = title.length
+        val amountStart = titleEnd + 1
+
+        centerText.setSpan(
+            ForegroundColorSpan(ContextCompat.getColor(context, R.color.text_secondary)),
+            0,
+            titleEnd,
+            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+        centerText.setSpan(
+            AbsoluteSizeSpan(13, true),
+            0,
+            titleEnd,
+            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+        centerText.setSpan(
+            ForegroundColorSpan(ContextCompat.getColor(context, R.color.text_primary)),
+            amountStart,
+            centerText.length,
+            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+        centerText.setSpan(
+            AbsoluteSizeSpan(16, true),
+            amountStart,
+            centerText.length,
+            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+        centerText.setSpan(
+            StyleSpan(Typeface.BOLD),
+            amountStart,
+            centerText.length,
+            Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+        return centerText
+    }
 
     private fun formatCurrentMonth(): String {
         val month = SimpleDateFormat(

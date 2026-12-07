@@ -78,4 +78,30 @@
         <item name="android:textStyle">bold</item>
         <item name="android:includeFontPadding">false</item>
     </style>
+
+    <style name="SpendWise.Text.ModuleScreenTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/module_screen_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.ModuleCardTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/module_card_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.ModuleDescription">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/module_description</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SpendWise.Text.ModuleAvailability">
+        <item name="android:textColor">@color/gold</item>
+        <item name="android:textSize">@dimen/module_availability</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
 </resources>

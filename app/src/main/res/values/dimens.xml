@@ -17,8 +17,9 @@
     <dimen name="balance_accent_width">32dp</dimen>
     <dimen name="balance_accent_height">3dp</dimen>
     <dimen name="chart_height">284dp</dimen>
-    <dimen name="chart_center_text_size">12dp</dimen>
-    <dimen name="chart_legend_text_size">11dp</dimen>
+    <dimen name="chart_center_text_size">16sp</dimen>
+    <dimen name="chart_legend_text_size">12sp</dimen>
+    <dimen name="chart_legend_horizontal_spacing">12dp</dimen>
     <dimen name="transaction_row_height">64dp</dimen>
     <dimen name="divider_height">1dp</dimen>
     <dimen name="elevation_card">2dp</dimen>
@@ -34,4 +35,11 @@
     <dimen name="text_transaction_title">14sp</dimen>
     <dimen name="text_transaction_metadata">12sp</dimen>
     <dimen name="text_transaction_amount">14sp</dimen>
+    <dimen name="module_icon_circle_size">112dp</dimen>
+    <dimen name="module_icon_size">64dp</dimen>
+    <dimen name="module_card_padding">24dp</dimen>
+    <dimen name="module_screen_title">24sp</dimen>
+    <dimen name="module_card_title">20sp</dimen>
+    <dimen name="module_description">14sp</dimen>
+    <dimen name="module_availability">12sp</dimen>
 </resources>

@@ -20,6 +20,11 @@
     <string name="nav_savings">Épargne</string>
     <string name="nav_profile">Profil</string>
     <string name="coming_soon">Bientôt disponible</string>
+    <string name="available_soon">Disponible prochainement</string>
+    <string name="transactions_description">Ajoutez, modifiez et filtrez vos revenus et dépenses.</string>
+    <string name="budgets_description">Définissez vos limites et suivez vos dépenses par catégorie.</string>
+    <string name="savings_description">Fixez vos objectifs et suivez votre progression d’épargne.</string>
+    <string name="profile_description">Gérez vos informations personnelles et vos préférences.</string>
     <string name="category_restaurant">Restaurant</string>
     <string name="category_freelance">Freelance</string>
     <string name="category_bills">Factures</string>

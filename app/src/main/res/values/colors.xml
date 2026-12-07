@@ -26,4 +26,11 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
+    <color name="chart_1">#C5A45B</color>
+    <color name="chart_2">#278B69</color>
+    <color name="chart_3">#4A7C9D</color>
+    <color name="chart_4">#8E6C8A</color>
+    <color name="chart_5">#B5763C</color>
+    <color name="chart_6">#5E6470</color>
+
 </resources>
